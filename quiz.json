@@ -1,0 +1,43 @@
+{
+  "math": [
+    {
+      "question": "12 * 12?",
+      "options": ["A. 100", "B. 144", "C. 121", "D. 112"],
+      "answer": "B"
+    },
+    {
+      "question": "What is the square root of 121?",
+      "options": ["A. 14", "B. 11", "C. 12", "D. 13"],
+      "answer": "B"
+    },
+    {
+        "question": "what is the binry of decimal number 3",
+        "options": [ "A. 101", "B. 11", "C. 100", "D.1001"],
+        "answer": "A"
+    }
+  ],
+  "general_knowledge": [
+    {
+      "question": "Which planet is closest to the Sun?",
+      "options": ["A. Venus", "B. Earth", "C. Mars", "D. Mercury"],
+      "answer": "D"
+    },
+    {
+      "question": "How many day does an Feb of an odd year have?",
+      "options": ["A. 27", "B. 28", "C. 31", "D. 30"],
+      "answer": "B"
+    }
+  ],
+  "history": [
+    {
+      "question": "In which year did Kenya gain independence?",
+      "options": ["A. 1963", "B. 1953", "C. 1960", "D. 1956"],
+      "answer": "A"
+    },
+    {
+      "question": "Who was the first President of Kenya?",
+      "options": ["A. Dedan Kimathi", "B. Tom Mboya", "C. Jommo Kenyatta", "D. Oginga Odinga"],
+      "answer": "C"
+    }
+  ]
+}
